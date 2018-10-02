@@ -8,7 +8,8 @@ Welcome to the scipion_zo_local_scipion wiki!
         
 **scipion_consumer.py:** creates the DLS folder structure and consumes start scipion message from webapp
         ( made into OO style with MarkB)
-         launch.py - scipion code entry point launches everything "locally" through a zocalo consumer ( no submission    to cluster works only on the basis of producer-consumer where scipion produces and the consumer consumes all the messages AT the PROTOCOL level)
+         
+**launch.py **- scipion code entry point launches everything "locally" through a zocalo consumer ( no submission    to cluster works only on the basis of producer-consumer where scipion produces and the consumer consumes all the messages AT the PROTOCOL level)
 
 **start_services.py :** hacks to make it a service known to dials
 
