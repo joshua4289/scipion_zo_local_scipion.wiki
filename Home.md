@@ -1,6 +1,7 @@
 Welcome to the scipion_zo_local_scipion wiki!
 
 **clear_motioncor2queue.py:** removes bad messages from zocalo queue by just acknowledging them 
+
 **generic_template.py:** makes a 2  node zocalo recipe out of  command to run and exit status of the command
 
 **motioncorr2.py:** scipion commands are converted to zocalo messages (pw_run_protocol.py)
